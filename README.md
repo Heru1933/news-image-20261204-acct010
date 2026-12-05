@@ -1,5 +1,9 @@
 # The World on One Day — Friday 4 December 2026
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct010/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct010/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
 One image summing up the world's news of Friday 4 December 2026:
 42 stories in a newspaper layout — 15 drawn lead stories and 27 more in
 brief — plus a numbers strip, a UTC timeline, and a numbered world map.
@@ -38,3 +42,7 @@ Python standard library and never writes inside the repository.
 All illustrations are drawn by hand in code — no faces, no victims, no
 blood, no real logos. Every story is dated to 4 December 2026; see
 NOTES.md for the date check.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
